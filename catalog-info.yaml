@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: team-handbook-1229a
+  description: Team handbook
+spec:
+  type: documentation
+  lifecycle: experimental
+  owner: team-docs
